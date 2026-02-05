@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Karate Club Admin</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🥋 Karate Club Admin Dashboard</h1>
+
+    <div class="card">
+        <h2>Students</h2>
+        <button onclick="loadStudents()">Load Students</button>
+        <table id="studentsTable">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Belt</th>
+            <th>Batch</th>
+        </tr>
+    </thead>
+    <tbody></tbody>
+</table>
+
+    </div>
+
+    <div class="card">
+        <h2>Generate Monthly Fees</h2>
+        <input type="text" id="month" placeholder="JAN-2026">
+        <input type="number" id="amount" placeholder="Amount">
+        <button onclick="generateFees()">Generate</button>
+        <p id="generateMsg" class="msg"></p>
+    </div>
+
+    <div class="card">
+        <h2>Pay Fee</h2>
+        <input type="number" id="payStudentId" placeholder="Student ID">
+        <input type="text" id="payMonth" placeholder="JAN-2026">
+        <button onclick="payFee()">Pay</button>
+        <p id="payMsg" class="msg"></p>
+    </div>
+
+    <div class="card">
+        <h2>Monthly Collection</h2>
+        <button onclick="loadCollection()">Load Collection</button>
+        <ul id="collectionList"></ul>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
